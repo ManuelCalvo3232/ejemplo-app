@@ -1,0 +1,9 @@
+{
+  "name": "ejemplo-app",
+  "version": "1.0.0",
+  "description": "Aplicacion de ejemplo para deploy en Dokploy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
